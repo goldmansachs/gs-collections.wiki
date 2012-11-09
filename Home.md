@@ -7,6 +7,7 @@
 Donald Raab chaired a workshop at the 2012 JVM Language Summit on Java Collections Framework design.
 
 http://wiki.jvmlangsummit.com/Java_Collections_Framework_Design
+
 http://wiki.jvmlangsummit.com/images/c/c2/Raab_Collections_Design.pdf
 
 Mohammad Rezaei presented at QCon New York 2012 on Fine Grained Coordinated Parallelism in a Real World Application
