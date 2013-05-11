@@ -2,6 +2,7 @@
 
 * [2.0](https://github.com/goldmansachs/gs-collections/wiki/2.0-Release-Notes) (August 2012)
 * [3.0](https://github.com/goldmansachs/gs-collections/wiki/3.0-Release-Notes) (March 2013)
+* [3.1](https://github.com/goldmansachs/gs-collections/wiki/3.1-Release-Notes) (May 2013)
 
 ## Documentation
 * [GS Collections User Reference Guide 1.2.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Reference Guide 1.2.0.pdf)
