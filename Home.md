@@ -12,3 +12,42 @@ https://github.com/goldmansachs/gs-collections/tags
 * Donald Raab presented at the Java Users Group in March 2013 on Java 8 lambda support in GS Collections.
 [[slides](http://www.goldmansachs.com/gs-collections/presentations/NYJUG_March_18_2013_GSCollections.pdf)]
 * Vladimir Zakharov shared memory usage comparisons between collections frameworks with the JSR 335 expert group [[slides](http://www.goldmansachs.com/gs-collections/presentations/GSC_Memory_Tests.pdf)]
+
+## Acquiring GS Collections
+
+### Maven
+```xml
+<dependency>
+  <groupId>com.goldmansachs</groupId>
+  <artifactId>gs-collections-api</artifactId>
+  <version>4.1.0</version>
+</dependency>
+
+<dependency>
+  <groupId>com.goldmansachs</groupId>
+  <artifactId>gs-collections</artifactId>
+  <version>4.1.0</version>
+</dependency>
+
+<dependency>
+  <groupId>com.goldmansachs</groupId>
+  <artifactId>gs-collections-testutils</artifactId>
+  <version>4.1.0</version>
+  <scope>test</scope>
+</dependency>
+
+<dependency>
+  <groupId>com.goldmansachs</groupId>
+  <artifactId>gs-collections-forkjoin</artifactId>
+  <version>4.1.0</version>
+</dependency>
+```
+
+### Ivy
+
+```xml
+<dependency org="com.goldmansachs" name="gs-collections-api" rev="4.1.0" />
+<dependency org="com.goldmansachs" name="gs-collections" rev="4.1.0" />
+<dependency org="com.goldmansachs" name="gs-collections-testutils" rev="4.1.0" />
+<dependency org="com.goldmansachs" name="gs-collections-forkjoin" rev="4.1.0"/>
+```
