@@ -2,7 +2,7 @@
 https://github.com/goldmansachs/gs-collections/tags
 
 ## Documentation
-* [Javadoc](http://www.goldmansachs.com/gs-collections/javadoc/4.0.0/index.html)
+* [Javadoc](http://www.goldmansachs.com/gs-collections/javadoc/4.2.0/index.html)
 * [GS Collections User Reference Guide 1.2.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Reference Guide 1.2.0.pdf)
 * [GS Collections Training Session and Kata 2.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Training Session and Kata 2.0.0.pdf)
 
@@ -20,34 +20,34 @@ https://github.com/goldmansachs/gs-collections/tags
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-api</artifactId>
-  <version>4.1.0</version>
+  <version>4.2.0</version>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections</artifactId>
-  <version>4.1.0</version>
+  <version>4.2.0</version>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-testutils</artifactId>
-  <version>4.1.0</version>
+  <version>4.2.0</version>
   <scope>test</scope>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-forkjoin</artifactId>
-  <version>4.1.0</version>
+  <version>4.2.0</version>
 </dependency>
 ```
 
 ### Ivy
 
 ```xml
-<dependency org="com.goldmansachs" name="gs-collections-api" rev="4.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections" rev="4.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections-testutils" rev="4.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections-forkjoin" rev="4.1.0"/>
+<dependency org="com.goldmansachs" name="gs-collections-api" rev="4.2.0" />
+<dependency org="com.goldmansachs" name="gs-collections" rev="4.2.0" />
+<dependency org="com.goldmansachs" name="gs-collections-testutils" rev="4.2.0" />
+<dependency org="com.goldmansachs" name="gs-collections-forkjoin" rev="4.2.0"/>
 ```
