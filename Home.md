@@ -3,8 +3,8 @@ https://github.com/goldmansachs/gs-collections/tags
 
 ## Documentation
 * [Javadoc](http://www.goldmansachs.com/gs-collections/javadoc/5.0.0/index.html)
-* [GS Collections User Reference Guide 4.2.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Reference Guide 4.2.0.pdf)
-* [GS Collections Training Session and Kata 2.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Training Session and Kata 2.0.0.pdf)
+* [GS Collections User Reference Guide 5.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Reference Guide 5.0.0.pdf)
+* [GS Collections Training Session and Kata 5.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Training Session and Kata 5.0.0.pdf)
 
 ## Presentations
 * Donald Raab chaired a workshop at the 2012 JVM Language Summit on Java Collections Framework design. [[info](http://wiki.jvmlangsummit.com/Java_Collections_Framework_Design)] [[slides](http://wiki.jvmlangsummit.com/images/c/c2/Raab_Collections_Design.pdf)]
