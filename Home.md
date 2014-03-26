@@ -2,7 +2,7 @@
 https://github.com/goldmansachs/gs-collections/tags
 
 ## Documentation
-* [Javadoc](http://www.goldmansachs.com/gs-collections/javadoc/4.2.0/index.html)
+* [Javadoc](http://www.goldmansachs.com/gs-collections/javadoc/5.0.0/index.html)
 * [GS Collections User Reference Guide 4.2.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Reference Guide 4.2.0.pdf)
 * [GS Collections Training Session and Kata 2.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Training Session and Kata 2.0.0.pdf)
 
