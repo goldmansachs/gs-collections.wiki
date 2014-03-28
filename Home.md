@@ -13,7 +13,16 @@ https://github.com/goldmansachs/gs-collections/tags
 [[slides](http://www.goldmansachs.com/gs-collections/presentations/NYJUG_March_18_2013_GSCollections.pdf)]
 * Vladimir Zakharov shared memory usage comparisons between collections frameworks with the JSR 335 expert group [[slides](http://www.goldmansachs.com/gs-collections/presentations/GSC_Memory_Tests.pdf)]
 
+## Articles
+
+* Donald Raab was interviewed by jClarity as part of the Stalwarts in Tech series. [[interview](http://www.jclarity.com/2013/11/26/stalwarts-in-tech-an-interview-with-donald-raab-gs-collections-lead/)]
+* Donald Raab and John Weir were interviewed by Java Magazine about Java 8 and their JCP work. [[article](http://www.oraclejavamagazine-digital.com/javamagazine/march_april_2014?sub_id=D6nCjwsqA1CBL#pg24)]
+
 ## Acquiring GS Collections
+
+### Download
+
+[Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cgs-collections)
 
 ### Maven
 ```xml
