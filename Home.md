@@ -7,16 +7,23 @@ https://github.com/goldmansachs/gs-collections/tags
 * [GS Collections Training Session and Kata 5.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Training Session and Kata 5.0.0.pdf)
 
 ## Presentations
-* Donald Raab chaired a workshop at the 2012 JVM Language Summit on Java Collections Framework design. [[info](http://wiki.jvmlangsummit.com/Java_Collections_Framework_Design)] [[slides](http://wiki.jvmlangsummit.com/images/c/c2/Raab_Collections_Design.pdf)]
-* Mohammad Rezaei presented at QCon New York 2012 on Fine Grained Coordinated Parallelism in a Real World Application [[video](http://www.infoq.com/presentations/Fine-Grained-Parallelism)] [[speaker info](http://qconnewyork.com/2012/qcon-nyc-2012/speaker/Mohammad%2BRezaei.html)] [[slides](http://qconnewyork.com/2012/dl/qcon-newyork-2012/slides/MohammadRezaei-Fine%20Grained%20Coordinated%20Parallelism.pdf)]
+### 2014
+
+* Donald Raab presented on new features of Java 8 and how they work with GS Collections to the New York Java User Group in May 2014. [[slides](http://www.goldmansachs.com/gs-collections/presentations/2014_05_19_NY_Java_User_Group.pdf)]
+
+### 2013
+* Vladimir Zakharov shared memory usage comparisons between collections frameworks with the JSR 335 expert group [[slides](http://www.goldmansachs.com/gs-collections/presentations/GSC_Memory_Tests.pdf)]
 * Donald Raab presented at the Java Users Group in March 2013 on Java 8 lambda support in GS Collections.
 [[slides](http://www.goldmansachs.com/gs-collections/presentations/NYJUG_March_18_2013_GSCollections.pdf)]
-* Vladimir Zakharov shared memory usage comparisons between collections frameworks with the JSR 335 expert group [[slides](http://www.goldmansachs.com/gs-collections/presentations/GSC_Memory_Tests.pdf)]
+
+### 2012
+* Mohammad Rezaei presented at QCon New York 2012 on Fine Grained Coordinated Parallelism in a Real World Application [[video](http://www.infoq.com/presentations/Fine-Grained-Parallelism)] [[speaker info](http://qconnewyork.com/2012/qcon-nyc-2012/speaker/Mohammad%2BRezaei.html)] [[slides](http://qconnewyork.com/2012/dl/qcon-newyork-2012/slides/MohammadRezaei-Fine%20Grained%20Coordinated%20Parallelism.pdf)]
+* Donald Raab chaired a workshop at the 2012 JVM Language Summit on Java Collections Framework design. [[info](http://wiki.jvmlangsummit.com/Java_Collections_Framework_Design)] [[slides](http://wiki.jvmlangsummit.com/images/c/c2/Raab_Collections_Design.pdf)]
+
 
 ## Articles
-
-* Donald Raab was interviewed by jClarity as part of the Stalwarts in Tech series. [[interview](http://www.jclarity.com/2013/11/26/stalwarts-in-tech-an-interview-with-donald-raab-gs-collections-lead/)]
 * Donald Raab and John Weir were interviewed by Java Magazine about Java 8 and their JCP work. [[article](http://www.oraclejavamagazine-digital.com/javamagazine/march_april_2014?sub_id=D6nCjwsqA1CBL#pg24)]
+* Donald Raab was interviewed by jClarity as part of the Stalwarts in Tech series. [[interview](http://www.jclarity.com/2013/11/26/stalwarts-in-tech-an-interview-with-donald-raab-gs-collections-lead/)]
 
 ## Acquiring GS Collections
 
