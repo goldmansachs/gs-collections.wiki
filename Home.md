@@ -2,6 +2,7 @@
 https://github.com/goldmansachs/gs-collections/tags
 
 ## Documentation
+* See what we do at the [Goldman Sachs Engineering site](http://www.goldmansachs.com/what-we-do/engineering).
 * [Javadoc](http://www.goldmansachs.com/gs-collections/javadoc/5.0.0/index.html)
 * [StackOverflow](http://stackoverflow.com/questions/tagged/gs-collections)
 * [GS Collections User Reference Guide 5.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Reference Guide 5.0.0.pdf)
