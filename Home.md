@@ -9,6 +9,7 @@ https://github.com/goldmansachs/gs-collections/tags
 
 ## Presentations
 ### 2014
+* Donald Raab and Craig Motlin presented at JavaOne 2014 on GS Collections and Java 8. [[slides](http://www.goldmansachs.com/gs-collections/presentations/2014-09-29_JavaOne_GSC.pptx)]
 * Craig Motlin presented at QCon New York 2014 on the performance of the parallel-lazy APIs in Java 8, Scala, and GS Collections. [[video and slides](http://www.infoq.com/presentations/java-streams-scala-parallel-collections)]
 * Craig Motlin was interviewed on InfoQ about the Origins and Benefits of GS Collections. [[video](http://www.infoq.com/interviews/motlin-GS-collections)]
 * Donald Raab presented on new features of Java 8 and how they work with GS Collections to the New York Java User Group in May 2014. [[slides](http://www.goldmansachs.com/gs-collections/presentations/2014_05_19_NY_Java_User_Group.pdf)]
