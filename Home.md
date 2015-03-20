@@ -41,34 +41,34 @@ https://github.com/goldmansachs/gs-collections/tags
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-api</artifactId>
-  <version>5.1.0</version>
+  <version>6.0.0</version>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections</artifactId>
-  <version>5.1.0</version>
+  <version>6.0.0</version>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-testutils</artifactId>
-  <version>5.1.0</version>
+  <version>6.0.0</version>
   <scope>test</scope>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-forkjoin</artifactId>
-  <version>5.1.0</version>
+  <version>6.0.0</version>
 </dependency>
 ```
 
 ### Ivy
 
 ```xml
-<dependency org="com.goldmansachs" name="gs-collections-api" rev="5.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections" rev="5.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections-testutils" rev="5.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections-forkjoin" rev="5.1.0"/>
+<dependency org="com.goldmansachs" name="gs-collections-api" rev="6.0.0" />
+<dependency org="com.goldmansachs" name="gs-collections" rev="6.0.0" />
+<dependency org="com.goldmansachs" name="gs-collections-testutils" rev="6.0.0" />
+<dependency org="com.goldmansachs" name="gs-collections-forkjoin" rev="6.0.0"/>
 ```
