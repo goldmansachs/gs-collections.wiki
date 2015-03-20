@@ -9,6 +9,9 @@ https://github.com/goldmansachs/gs-collections/tags
 * [GS Collections Training Session and Kata 5.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Training Session and Kata 5.0.0.pdf)
 
 ## Presentations
+### 2015
+* Craig Motlin presented at Scala Days San Francisco 2015 on Scala Collections Performance. [[slides](http://www.goldmansachs.com/gs-collections/presentations/2015-03-17 Scala Days 2015 - Scala Collections Performance.pptx)]
+
 ### 2014
 * Donald Raab and Craig Motlin presented at JavaOne 2014 on GS Collections and Java 8. [[slides](http://www.goldmansachs.com/gs-collections/presentations/2014-09-29_JavaOne_GSC.pptx)]
 * Craig Motlin presented at QCon New York 2014 on the performance of the parallel-lazy APIs in Java 8, Scala, and GS Collections. [[video and slides](http://www.infoq.com/presentations/java-streams-scala-parallel-collections)]
