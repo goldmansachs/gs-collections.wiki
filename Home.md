@@ -10,10 +10,9 @@ https://github.com/goldmansachs/gs-collections/tags
 
 ## Presentations
 ### 2015
-
-* Craig Motlin presented at Scala Days San Francisco 2015 on Scala Collections Performance. [[slides](http://www.goldmansachs.com/gs-collections/presentations/2015-03-17 Scala Days 2015 - Scala Collections Performance.pptx)]
 * Hiroshi Ito presented at JJUG CCC 2015 Spring on GS Collections and Java 8. [[slides (in Japanese)](http://www.goldmansachs.com/gs-collections/presentations/2015-04-11_JJUG_CCC.pdf)]
 * Hiroshi Ito presented at Java Day Tokyo 2015 on How Goldman Sachs works with Java. [[video (in Japanese)](https://youtu.be/e8FSqJv1htU)] [[slides  (in Japanese)](http://www.goldmansachs.com/gs-collections/presentations/2015-04-08_JavaDayTokyo.pdf)]
+* Craig Motlin presented at Scala Days San Francisco 2015 on Scala Collections Performance. [[slides](http://www.goldmansachs.com/gs-collections/presentations/2015-03-17 Scala Days 2015 - Scala Collections Performance.pptx)]
 
 ### 2014
 * Donald Raab and Craig Motlin presented at JavaOne 2014 on GS Collections and Java 8. [[slides](http://www.goldmansachs.com/gs-collections/presentations/2014-09-29_JavaOne_GSC.pptx)]
