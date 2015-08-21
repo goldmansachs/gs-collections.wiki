@@ -24,7 +24,6 @@ https://github.com/goldmansachs/gs-collections/tags
 * Vladimir Zakharov shared memory usage comparisons between collections frameworks with the JSR 335 expert group [[slides](http://www.goldmansachs.com/gs-collections/presentations/GSC_Memory_Tests.pdf)]
 * Donald Raab presented at the Java Users Group on Java 8 lambda support in GS Collections.
 [[slides](http://www.goldmansachs.com/gs-collections/presentations/NYJUG_March_18_2013_GSCollections.pdf)]
-* Donald Raab was interviewed by JClarity for their Stalwarts in Tech series. [[article](http://www.jclarity.com/2013/11/26/stalwarts-in-tech-an-interview-with-donald-raab-gs-collections-lead/)]
 
 ### 2012
 * Mohammad Rezaei presented at QCon New York 2012 on Fine Grained Coordinated Parallelism in a Real World Application [[video](http://www.infoq.com/presentations/Fine-Grained-Parallelism)] [[speaker info](http://qconnewyork.com/2012/qcon-nyc-2012/speaker/Mohammad%2BRezaei.html)] [[slides](http://qconnewyork.com/2012/dl/qcon-newyork-2012/slides/MohammadRezaei-Fine%20Grained%20Coordinated%20Parallelism.pdf)]
