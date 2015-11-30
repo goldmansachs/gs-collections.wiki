@@ -3,7 +3,7 @@ https://github.com/goldmansachs/gs-collections/tags
 
 ## Documentation
 * See what we do at the [Goldman Sachs Engineering site](http://www.goldmansachs.com/what-we-do/engineering).
-* [Javadoc](http://www.goldmansachs.com/gs-collections/javadoc/6.1.0/index.html)
+* [Javadoc](http://www.goldmansachs.com/gs-collections/javadoc/7.0.0/index.html)
 * [StackOverflow](http://stackoverflow.com/questions/tagged/gs-collections)
 * [GS Collections User Reference Guide 5.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Reference Guide 5.0.0.pdf)
 * [GS Collections Training Session and Kata 5.0.0](http://www.goldmansachs.com/gs-collections/documents/GS Collections Training Session and Kata 5.0.0.pdf)
@@ -46,34 +46,34 @@ https://github.com/goldmansachs/gs-collections/tags
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-api</artifactId>
-  <version>6.1.0</version>
+  <version>7.0.0</version>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections</artifactId>
-  <version>6.1.0</version>
+  <version>7.0.0</version>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-testutils</artifactId>
-  <version>6.1.0</version>
+  <version>7.0.0</version>
   <scope>test</scope>
 </dependency>
 
 <dependency>
   <groupId>com.goldmansachs</groupId>
   <artifactId>gs-collections-forkjoin</artifactId>
-  <version>6.1.0</version>
+  <version>7.0.0</version>
 </dependency>
 ```
 
 ### Ivy
 
 ```xml
-<dependency org="com.goldmansachs" name="gs-collections-api" rev="6.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections" rev="6.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections-testutils" rev="6.1.0" />
-<dependency org="com.goldmansachs" name="gs-collections-forkjoin" rev="6.1.0"/>
+<dependency org="com.goldmansachs" name="gs-collections-api" rev="7.0.0" />
+<dependency org="com.goldmansachs" name="gs-collections" rev="7.0.0" />
+<dependency org="com.goldmansachs" name="gs-collections-testutils" rev="7.0.0" />
+<dependency org="com.goldmansachs" name="gs-collections-forkjoin" rev="7.0.0"/>
 ```
